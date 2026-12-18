@@ -10,6 +10,8 @@ This repository contains the hardware design. The FPGA gateware and software liv
 
 <div style="text-align: center;"><img src="https://resources.oshwa.org/files/assets/oshw-logo-filled-color.svg" alt="Open Source Hardware Logo" width="100"></div>
 
+![Picture of Plane Watcher 3D Printed Enclosure](assets/planewatcher_proto_1.3_3dprinted_case.jpg)
+
 ## Status
 
 Prototype board revision 1.3 is the latest fabricated and tested revision. Production board revision 1.4 is still being refined and has not yet been fabricated or validated.
